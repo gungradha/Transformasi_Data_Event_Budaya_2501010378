@@ -1,0 +1,13 @@
+fitur,teknik,alasan
+total_pendapatan,perkalian,nilai transaksi sebenarnya per baris; dasar analisis pendapatan event
+pendapatan_per_menit,rasio,membandingkan produktivitas pendapatan event dengan durasi berbeda
+segmen_pembelian,binning,mengelompokkan ukuran pembelian (individu s.d. rombongan) untuk pelaporan
+kategori_harga,binning,mengelompokkan tiket ekonomi/menengah/premium untuk analisis segmen harga
+kategori_durasi,binning,memudahkan perbandingan event pendek vs panjang
+tiket_per_jam,rasio,intensitas penjualan relatif terhadap lama event
+akhir_pekan,komponen tanggal,membandingkan pola hari kerja vs akhir pekan
+high_season,musim,"konteks musim liburan Bali (Jul, Agu, Des)"
+hari_libur,kalender,pengaruh hari raya/libur nasional terhadap penjualan
+sentimen,teks (lexicon),mengubah komentar bebas menjadi label yang bisa dihitung
+tiket_harian_ma7,rolling mean,"meredam fluktuasi harian, melihat tren mingguan"
+delta_tiket_harian,selisih,mendeteksi lonjakan/penurunan mendadak antar hari

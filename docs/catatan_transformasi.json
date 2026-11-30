@@ -1,0 +1,48 @@
+{
+  "dibuat": "2026-11-30T13:46:32",
+  "sumber": "event_budaya_bersih.csv",
+  "jumlah_baris": 150,
+  "jumlah_kolom_awal": 10,
+  "jumlah_kolom_akhir": 36,
+  "kolom_baru": [
+    "jenis_tiket_raw",
+    "asal_pengunjung_raw",
+    "tanggal_raw",
+    "tahun",
+    "bulan",
+    "kuartal",
+    "hari",
+    "minggu_ke",
+    "akhir_pekan",
+    "high_season",
+    "hari_libur",
+    "komentar_bersih",
+    "komentar_token",
+    "jumlah_kata",
+    "sentimen",
+    "total_pendapatan",
+    "pendapatan_per_menit",
+    "tiket_per_jam",
+    "segmen_pembelian",
+    "kategori_harga",
+    "kategori_durasi",
+    "tiket_harian",
+    "tiket_harian_ma7",
+    "delta_tiket_harian",
+    "pendapatan_minmax",
+    "pendapatan_z"
+  ],
+  "langkah": [
+    "normalisasi jenis_tiket & asal_pengunjung (mapping_kategori.json)",
+    "parsing tanggal_event berformat campuran (ISO dan DD/MM/YYYY) + komponen waktu",
+    "normalisasi teks komentar + label sentimen berbasis lexicon",
+    "fitur turunan (rasio, binning, rolling, selisih) - lihat alasan_fitur.csv",
+    "reshape wide/long",
+    "scaling min-max & z-score (scaler_params.json)"
+  ],
+  "catatan_kualitas": [
+    "lokal diasumsikan Domestik",
+    "tanggal slash diasumsikan DD/MM/YYYY (terbukti oleh nilai dengan hari > 12)",
+    "daftar hari libur adalah contoh, harus diverifikasi dengan kalender resmi"
+  ]
+}
