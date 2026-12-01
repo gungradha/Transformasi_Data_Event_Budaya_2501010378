@@ -145,7 +145,3 @@ Letakkan `event_budaya_bersih.csv` di `data/interim/` sebelum menjalankan notebo
 | Format wide dan long beserta skenario penggunaan | Langkah 6 |
 | Perbandingan min-max dan z-score beserta kapan dipakai | Langkah 7, `docs/scaler_params.json` |
 | Notebook dijalankan penuh, `data/raw` tidak ditimpa, tanpa API key | seluruh notebook |
-
-## Lisensi dan penggunaan
-
-Dibuat untuk keperluan perkuliahan. Data bersifat fiktif dan hanya untuk latihan.
