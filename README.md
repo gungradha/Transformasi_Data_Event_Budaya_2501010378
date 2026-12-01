@@ -8,7 +8,7 @@ Sub-CPMK: SubCPMK-243-06-17-03
 | | |
 |---|---|
 | **Nama** | `Anak Agung Radha Noviyanti` |
-| **NIM** | 2501010378 |
+| **NIM** | `2501010378` |
 | **Kelas** | `E` |
 
 ---
